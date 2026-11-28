@@ -1,3 +1,4 @@
 GPS-Less Guidance (Navigation without GPS)
 
-<img width="1688" height="872" alt="image" src="https://github.com/user-attachments/assets/31943d96-9317-47e4-a196-6c35f5a78ae9" />
+<img width="947" height="620" alt="image" src="https://github.com/user-attachments/assets/de83bce0-9e6c-4271-8cc1-e9ac1518b245" />
+
